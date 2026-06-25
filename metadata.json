@@ -1,0 +1,9 @@
+{
+  "name": "SwachhAI",
+  "description": "A hyperlocal waste and civic issue management platform powered by Gemini AI and Google Maps.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
